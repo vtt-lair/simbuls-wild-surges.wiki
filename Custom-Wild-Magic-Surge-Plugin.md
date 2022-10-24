@@ -2,6 +2,7 @@ Below is an example of implementing a custom Wild Magic Surge handler using the 
 
 <details>
 <summary>Fae Surges Worldscript</summary>
+
 ```javascript
 class WildMagicSurge {
 
