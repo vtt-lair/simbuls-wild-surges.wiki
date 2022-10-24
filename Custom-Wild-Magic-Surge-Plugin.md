@@ -1,7 +1,7 @@
 Below is an example of implementing a custom Wild Magic Surge handler using the ```WildMagic``` api. It was prompted by user ```alvro#7825``` and is called "Fae Surges". Each time a surge roll occurs and the spell does not cause a surge, the actor's secondary resource will be incremented by the spell level. Further d20 surge rolls will be reduced by this value, inevitably causing a surge after a several spells, which resets the secondary resource to 0.
 
 Fae Surges Worldscript
-``` [js]
+```javascript
 class WildMagicSurge {
 
   static init() {
